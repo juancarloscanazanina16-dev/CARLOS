@@ -1,0 +1,1 @@
+window.SSOMA_CONFIG = {supabaseUrl:'',supabaseAnonKey:''};
