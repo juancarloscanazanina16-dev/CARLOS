@@ -1,0 +1,1 @@
+Dashboard SSOMA: configurar Supabase con schema.sql; definir URL y clave publica anon en config.js; crear usuario en Authentication; activar GitHub Pages para rama main carpeta / (sitio en /CARLOS/ssoma/). No introducir datos personales hasta configurar autenticacion y probar permisos.
